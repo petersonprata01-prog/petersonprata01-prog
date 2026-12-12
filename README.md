@@ -1,16 +1,30 @@
-## Hi there 👋
+# Olá! Sou Peterson Prata 👋
 
-<!--
-**petersonprata01-prog/petersonprata01-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas, em formação em desenvolvimento de software, com foco em Backend Java, SQL e Fullstack.
 
-Here are some ideas to get you started:
+Busco uma oportunidade de estágio para aprender com uma equipe e contribuir com projetos reais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Estudos e prática
+
+- Java e lógica de programação.
+- SQL e PostgreSQL.
+- Git e GitHub.
+- HTML, CSS e JavaScript em projetos práticos.
+
+
+## Projeto em destaque
+
+### Kanban — Organizador de tarefas
+
+Aplicativo para organizar tarefas nas etapas A fazer, Em andamento e Concluído.
+
+- Desenvolvido com HTML, CSS e JavaScript.
+- Armazenamento local no navegador.
+- Temas claro e escuro e layout responsivo.
+- 11 testes unitários de regras e persistência.
+
+[Conheça o projeto e veja como executar](https://github.com/petersonprata01-prog/kanban-organizador)
+
+## Contato
+
+[Meu LinkedIn](https://www.linkedin.com/in/peterson-prata-4832a2106)
